@@ -1,0 +1,5 @@
+logoWidth=150
+logoHeight=100
+position=top-left
+marginX=10
+marginY=10
