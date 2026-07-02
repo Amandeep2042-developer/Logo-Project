@@ -9,7 +9,7 @@ A simple Java desktop application that automatically adds a logo (watermark) to 
 - Resize logo using configuration
 - Choose logo position
 - Adjustable X and Y margins
-- Automatically creates required folders
+- output-images/ (Automatically created when the application runs)
 - Preserves image transparency where possible
 
 ---
